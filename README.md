@@ -45,6 +45,5 @@ measurements in `benchmarks/results.csv`.
 
 ## License
 
-The project uses the MIT License with an additional “NO CLAUDE” restriction.
-That restriction makes this a custom license, not the unmodified standard MIT
-License.
+The project uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), a
+source-available custom license, not the standard MIT License.
